@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista</title>
+    <link rel="stylesheet" href="todo.css" />
+    <link rel="icon" type="image/png" href="To do List.png">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <button id="menu-btn">
+            <img src="arrowVoltar.png" alt="">
+            <p>Início</p>
+        </button>
+        <button id="btnLista">Nome da Lista</button>
+    </div>
+
+    <div class="container">
+
+
+        <div class="content">
+
+            <div class="columns">
+                <div class="column" data-status="todo">
+                    <h3>A Fazer</h3>
+                    <div class="task-field">
+                        <p>Adicionar uma tarefa</p>
+                    </div>
+                </div>
+
+                <div class="column" data-status="doing">
+                    <h3>Fazendo</h3>
+                </div>
+
+                <div class="column" data-status="done">
+                    <h3>Concluídas</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="rodape"></footer>
+
+    <script src="todo.js"></script>
+</body>
+
+</html>

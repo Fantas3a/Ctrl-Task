@@ -1,0 +1,192 @@
+/* ===== CONFIGURAÇÃO BASE (estilos gerais da página) ===== */
+
+body {
+    margin: 0; /* Remove espaçamentos padrão do navegador */
+    font-family: "Segoe UI", Arial, sans-serif; /* Define fonte da página */
+    background-color: #ffffff; /* Cor de fundo */
+}
+
+/* ===== TOPO (barra superior) ===== */
+
+.topbar {
+    width: 100%; /* O topo ocupa toda a largura */
+    height: 63px; /* Altura fixa */
+    display: flex; /* Alinha itens lado a lado */
+    align-items: center; /* Centraliza itens verticalmente */
+    padding: 0 20px; /* Espaço interno nas laterais */
+    box-sizing: border-box; /* Inclui padding no cálculo do tamanho */
+    gap: 15px; /* Espaço entre os elementos */
+}
+
+.search-bar {
+    flex: 1; /* Ocupa o espaço disponível */
+    display: flex;
+    justify-content: center; /* Centraliza a barra de pesquisa */
+}
+
+.search-input {
+    width: 100%; /* Ocupa toda a largura possível */
+    max-width: 480px; /* Máximo tamanho da barra */
+    height: 38px; /* Altura do campo */
+    border-radius: 10px; /* Bordas arredondadas */
+    border: none; /* Remove borda */
+    padding-left: 35px; /* Espaço interno à esquerda */
+    font-size: 14px;
+    background-color: #0c2a60; /* Cor do fundo */
+    color: white; /* Cor do texto digitado */
+}
+
+.search-input::placeholder {
+    color: #cdd3e0; /* Cor do texto de placeholder */
+}
+
+.topbar-option {
+    color: #061a3a; /* Cor da fonte */
+    font-size: 15px; /* Tamanho do texto */
+    cursor: pointer; /* Muda cursor ao passar por cima */
+}
+
+/* ===== LAYOUT PRINCIPAL ===== */
+
+.container {
+    display: flex; /* Sidebar e conteúdo lado a lado */
+    min-height: calc(100vh - 63px); /* Altura total menos o topo */
+    background-color: white;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar {
+    width: 220px; /* Largura fixa da sidebar */
+    background-color: #ffffff;
+    padding: 25px 15px; /* Espaçamento interno */
+    box-sizing: border-box;
+    border-right: 2px solid #ececec; /* Linha separando do conteúdo */
+}
+
+.menu-btn {
+    width: 100%; /* Cada botão ocupa toda largura da sidebar */
+    background-color: #0b1f46; /* Cor do botão */
+    color: white; /* Cor do texto */
+    padding: 10px 0; /* Altura dos botões */
+    padding-left: 18px; /* Desloca o texto levemente para a direita */
+    text-align: left; /* Texto alinhado à esquerda */
+    margin-bottom: 12px; /* Espaço entre os botões */
+    border: none;
+    border-radius: 6px; /* Bordas arredondadas */
+    cursor: pointer; /* Cursor de clique */
+    font-size: 15px;
+    font-weight: 500; /* Texto seminegrito */
+}
+
+.new-list {
+    background: none; /* Remove cor de fundo */
+    border: none;
+    color: #0b1f46; /* Azul escuro */
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 20px; /* Espaço acima */
+    display: flex;
+    align-items: center;
+    gap: 6px; /* Espaço entre o ícone e o texto */
+}
+
+/* ===== CONTEÚDO PRINCIPAL ===== */
+
+.content {
+    flex: 1; /* Ocupa todo o espaço restante */
+    padding: 20px 35px; /* Espaçamento interno */
+}
+
+.list-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 10px 0; /* Margem inferior */
+    height: 38px;
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.task-field {
+    width: 100%; /* Para não quebrar no mobile */
+    max-width: 500px; /* Limita largura */
+    height: 40px;
+    background-color: #c9c9c9; /* Cinza do campo */
+    display: flex; /* Alinha círculo e texto lado a lado */
+    align-items: center;
+    padding: 0 12px; /* Espaço interno */
+    border-radius: 4px; /* Bordas arredondadas */
+    gap: 12px; /* Espaço entre círculo e texto */
+}
+
+.circle {
+    width: 18px;
+    height: 18px;
+    background-color: #ffffff;
+    border-radius: 50%; /* Torna o elemento um círculo */
+    border: 1px solid #8f8f8f; /* Borda cinza */
+}
+
+/* ===== RODAPÉ ===== */
+
+.rodape {
+    width: 100%;
+    height: 70px;
+    background-color: #06224e;
+}
+
+/* ===================================================
+   RESPONSIVIDADE — adapta o site para telas menores
+=================================================== */
+
+/* ----- Tablets (telas até 768px) ----- */
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 170px; /* Sidebar fica mais estreita */
+    }
+
+    .search-input {
+        width: 80%; /* Diminui um pouco a largura da barra de pesquisa */
+    }
+}
+
+/* ----- Celulares (telas até 600px) ----- */
+@media (max-width: 600px) {
+
+    .topbar {
+        gap: 8px; /* Reduz espaço entre elementos */
+        padding: 0 12px;
+    }
+
+    .topbar-option {
+        font-size: 13px; /* Texto menor */
+    }
+
+    .sidebar {
+        width: 140px; /* Sidebar mais fina */
+        padding: 20px 10px;
+    }
+
+    .menu-btn {
+        font-size: 14px; /* Texto menor */
+        padding: 8px; /* Botões mais compactos */
+    }
+
+    .content {
+        padding: 15px 20px; /* Reduz margens */
+    }
+
+    .task-field {
+        width: 100%; /* Ocupa toda largura disponível */
+    }
+}
+
+.rodape {
+    width: 100%;
+    height: 80px;
+    background-color: #06224e;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
